@@ -80,13 +80,6 @@ The ALU generates seven flags to indicate operation results and special conditio
 │
 ├── tb/
 │   └── tb_alu_16bit.v
-│
-├── docs/
-│   └── FPGA_PROJECT_REPORT.pdf
-│
-├── .gitignore
-├── LICENSE
-└── README.md
 ```
 
 ## 7. Tools and Technologies
@@ -123,24 +116,15 @@ The RTL Viewer and Technology Map Viewer can be used to inspect the generated ha
 - FPGA-based computing.
 - Arithmetic and logical processing.
 - Verilog HDL learning and implementation.
-
-## 11. Future Scope
-
-- Parameterized ALU for different data widths.
-- Improved status flag logic.
-- Signed multiplication and division.
-- Pipelined architecture.
-- Integration with a complete processor.
-- FPGA hardware testing and optimization.
-
-## 12. References
+  
+## 11. References
 
 - *Digital Design* – M. Morris Mano.
 - *Verilog HDL* – Samir Palnitkar.
 - Intel Quartus II Documentation.
 - ModelSim User Manual.
 
-## 13. Author
+## 12. Author
 
 **Vandan Patel**
 
